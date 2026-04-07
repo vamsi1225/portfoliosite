@@ -8,7 +8,7 @@ export default function AboutIntro() {
           About Me?
         </h2>
         <p className="text-lg leading-relaxed">
-          I&apos;m a full stack web developer with 3 years of experience building responsive, scalable, and user-focused applications. From crafting clean front-end interfaces with React, Angular, and Material UI to building robust backends using Node.js, Express.js, GraphQL, MySQL and PostgreSQL, I enjoy owning the full development pipeline especially when deploying cloud-native solutions on AWS (S3, RDS, Lambda, Step Functions).
+          I&apos;m a full stack web developer with 4 years of experience building responsive, scalable, and user-focused applications. From crafting clean front-end interfaces with React, Angular, and Material UI to building robust backends using Node.js, Express.js, GraphQL, MySQL and PostgreSQL, I enjoy owning the full development pipeline especially when deploying cloud-native solutions on AWS (S3, RDS, Lambda, Step Functions).
         </p>
         <p className="text-lg leading-relaxed mt-4">
           I&apos;ve delivered real-world solutions across healthcare, e-commerce, and internal enterprise platforms, focusing on reliability, performance, and user experience. I work comfortably with TypeScript, JavaScript, SQL, and modern tools like TypeORM, Apollo Client, and MongoDB. Git is my daily companion, and I value clean version control, modular design, and readable code.

@@ -22,36 +22,36 @@ const technologies = [
   { name: 'TypeScript', logo: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg' },
 ];
 
-export default function Skills(){
-    return <div>
-       <div className="text-center mb-8 lg:mb-12">
-        <h2 className="text-3xl sm:text-4xl font-bold">Skills</h2>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-6 lg:gap-8 mt-8 px-4">
-          {technologies.map((tech, index) => (
-            <div 
-              key={index}
-              className="flex flex-col items-center justify-center p-6 bg-gray-100/10 rounded-xl hover:bg-gray-100/20 hover:scale-105 transition-all duration-300 border-2 border-gray-300/30 hover:border-gray-200/50 shadow-xl hover:shadow-2xl hover:shadow-white/10 backdrop-blur-md"
-            >
-              <div className="mb-3 flex items-center justify-center min-h-[80px] w-full bg-white/20 rounded-lg p-4 backdrop-blur-sm border border-white/20">
-                <img
-                  src={tech.logo}
-                  alt={tech.name}
-                  width={80}
-                  height={80}
-                  className="object-contain w-auto h-auto filter brightness-125 contrast-125 drop-shadow-lg"
-                  style={{ maxWidth: '80px', maxHeight: '80px' }}
-                  onError={() => {
-                    console.error(`Failed to load logo for ${tech.name}:`, tech.logo);
-                  }}
-                />
-              </div>
-              <span className="text-sm sm:text-base font-semibold text-gray-100 mt-2 text-center">
-                {tech.name}
-              </span>
-            </div>
-          ))}
-        </div>
-
+export default function Skills() {
+  return (
+    <section className="py-10 md:py-14 px-4 md:px-0 max-w-6xl mx-auto">
+      <div className="text-center mb-10">
+        <p className="text-sm uppercase tracking-[0.3em] text-emerald-400">Skills</p>
+        <h2 className="mt-3 text-3xl sm:text-4xl font-semibold text-white">Technology skillset</h2>
+        <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-gray-300 leading-7">
+          The tools and frameworks I use to build modern, reliable, and expressive web applications.
+        </p>
       </div>
-    </div>
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+        {technologies.map((tech) => (
+          <div
+            key={tech.name}
+            className="group flex flex-col items-center justify-center gap-4 rounded-[1.75rem] border border-white/10 bg-slate-950/80 p-5 text-center transition-transform duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:bg-slate-900/90"
+          >
+            <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-white/5 p-4 transition duration-300 group-hover:bg-emerald-400/10">
+              <img
+                src={tech.logo}
+                alt={tech.name}
+                width={64}
+                height={64}
+                className="object-contain w-full h-full"
+              />
+            </div>
+            <span className="text-sm font-semibold text-gray-100">{tech.name}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }

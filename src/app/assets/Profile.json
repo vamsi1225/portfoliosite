@@ -1,0 +1,165 @@
+{
+  "basics": {
+    "name": "Sai Vamsikrishna Vinay Morisetti",
+    "title": "Full Stack Developer | AI & Cloud Systems | Node.js, React, AWS | LLM‑Powered Applications | Scalable Production Platforms",
+    "summary": "I’m a full stack web developer with 4 years of experience building responsive, scalable, and user-focused applications. From crafting clean front-end interfaces with React, Angular, and Material UI to building robust backends using Node.js, Express.js, GraphQL, MySQL and PostgreSQL, I enjoy owning the full development pipeline especially when deploying cloud-native solutions on AWS (S3, RDS, Lambda, Step Functions). I've delivered real-world solutions across healthcare, e-commerce, and internal enterprise platforms, focusing on reliability, performance, and user experience. I work comfortably with TypeScript, JavaScript, SQL, and modern tools like TypeORM, Apollo Client, and MongoDB. Git is my daily companion, and I value clean version control, modular design, and readable code. I’m also exploring how AI can be integrated into full stack apps to make them smarter, faster, and more adaptive. I’m always excited to learn new technologies, collaborate with teams, and solve meaningful problems through code.",
+    "location": "Cleveland, Ohio, United States",
+    "email": "msvamsikvinay@gmail.com",
+    "phone": "+1 (216) 600-6350 (Mobile)",
+    "links": [
+      "www.linkedin.com/in/saivamsi morisetti (LinkedIn)",
+      "vamsi-morisetti-portfolio.netlify.app/ (Portfolio)"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Shorelight",
+      "role": "AI Developer",
+      "dates": "October 2024 - December 2025 ",
+      "location": "Cleveland, Ohio, United States",
+      "bullets": [
+        "Worked on end‑to‑end development of AI‑assisted housing management systems, including backend services, cloud deployment, and frontend interfaces.",
+        "Built event‑driven workflows and agent‑based support using LLMs to automate housing operations and handle real‑time student inquiries.",
+        "Emphasized system reliability, monitoring, and auditability to support production usage at scale and enable continuous operational improvement."
+      ]
+    },
+    {
+      "company": "UAVistas",
+      "role": "Database Engineer",
+      "dates": "October 2024 - December 2024",
+      "location": "Cleveland, Ohio, United States",
+      "bullets": [
+        "Designed and implemented the backend database infrastructure for a cloud-based SaaS platform focused on visual data management.",
+        "My primary responsibility was to build a scalable and secure system for storing image data (JPEGs and TIFFs) that could support machine learning workflows and integrate seamlessly with the platform's frontend and API layers.",
+        "I utilized AWS S3 for cloud-based image storage and AWS RDS with PostgreSQL for structured metadata management.",
+        "The solution supported automated file handling and retrieval, ensuring reliable access to large datasets across various application components.",
+        "This work was critical in preparing the platform for full-scale release, and I collaborated closely with product stakeholders to align technical delivery with real-world use cases."
+      ]
+    },
+    {
+      "company": "Cleveland State University",
+      "role": "Conference Services Manager",
+      "dates": "August 2024 - October 2024",
+      "location": "Cleveland, Ohio, United States",
+      "bullets": [
+        "As a Conference Services Manager, I worked with a team to set up rooms and event spaces for campus events, meetings, and conferences.",
+        "My role involved coordinating with clients and university staff to understand event requirements, organizing furniture layouts and equipment setup, and ensuring everything was ready on time.",
+        "I led a team of student staff, delegated tasks efficiently, and made sure the space met both functional and aesthetic expectations.",
+        "Whether it was a small meeting or a large-scale event, I took ownership of making the setup process smooth, professional, and stress-free for the clients."
+      ],
+      "extra_context": ""
+    },
+    {
+      "company": "Cleveland State University",
+      "role": "Conference Services Assistant",
+      "dates": "September 2023 - August 2024 ",
+      "location": "Cleveland, Ohio, United States",
+      "bullets": [
+        "Assisted with the physical setup and breakdown of rooms and event spaces for campus meetings, conferences, and special events.",
+        "Responsibilities included arranging tables, chairs, and AV equipment according to event specifications, ensuring that all setups were completed on time and met client expectations.",
+        "Worked closely with supervisors and team members to adapt quickly to last-minute changes and maintain a clean, safe, and organized environment.",
+        "Gained experience in logistics, event coordination support, and working in fast-paced, customer-facing settings."
+      ]
+    },
+    {
+      "company": "Absyz Inc.",
+      "role": "Software Engineer",
+      "dates": "April 2021 - June 2023",
+      "location": "Hyderabad, Telangana, India",
+      "bullets": [
+        "At Absyz Software Consulting, I worked as a Full Stack Developer on end-to-end solutions for web applications across healthcare, e-commerce, and enterprise platforms.",
+        "I built scalable RESTful APIs using Node.js and Express.js, improving backend response times and ensuring secure, reliable data communication.",
+        "By optimizing database interactions with TypeORM and MySQL, I contributed to a 20% boost in performance and helped support high traffic workloads.",
+        "On the frontend, I developed responsive, modular interfaces using React and Angular, which streamlined development cycles and made ongoing updates more efficient.",
+        "My work directly supported faster product rollouts, better user experiences, and helped the company deliver critical solutions to clients on time.",
+        "I also collaborated closely with cross-functional teams, maintained clean Git workflows, and ensured that each application was built with performance, maintainability, and scalability in mind."
+      ],
+      "extra_context": ""
+    },
+    {
+      "company": "Absyz Inc.",
+      "role": "Intern",
+      "dates": "September 2020 - April 2021",
+      "location": "Hyderabad, Telangana, India",
+      "bullets": []
+    }
+  ],
+  "achievements": [
+    {
+      "item": "20% boost in performance",
+      "context": "Contributed to performance improvement by optimizing database interactions with TypeORM and MySQL at Absyz Inc."
+    }
+  ],
+  "projects": [],
+  "skills": [
+    {
+      "category": "Top Skills",
+      "items": [
+        "AI-Powered Development",
+        "Claude",
+        "Claude Agent SDK"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Angular",
+        "Material UI",
+        "TypeScript",
+        "JavaScript",
+        "Apollo Client"
+      ]
+    },
+    {
+      "category": "Backend & Database",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "GraphQL",
+        "MySQL",
+        "PostgreSQL",
+        "MongoDB",
+        "TypeORM",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Cloud & Tools",
+      "items": [
+        "AWS (S3, RDS, Lambda, Step Functions)",
+        "Git",
+        "LLMs",
+        "Event-driven workflows"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Cleveland State University",
+      "degree": "Master's degree, Management Information Systems, General",
+      "dates": "August 2023 - December 2025"
+    },
+    {
+      "institution": "Gandhi Institute of Technology & Management (GITAM) University, Visakhapatnam",
+      "degree": "Bachelor of Technology, Mechanical Engineering",
+      "dates": "2015 - 2019"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AWS Certified Solutions Architect – Associate"
+    }
+  ],
+  "extra": [
+    "Contact",
+    "Certifications",
+    "Experience",
+    "Education",
+    "Let's Connect!! If you want to have conversations about careers, tech, and opportunities, feel free to reach out at msvamsikvinay@gmail.com or send a message here on LinkedIn!!",
+    "Page 1 of 4",
+    "Page 2 of 4",
+    "Page 3 of 4",
+    "Page 4 of 4"
+  ]
+}
