@@ -20,53 +20,51 @@ const certifications = [
 ];
 
 export default function Certifications() {
-
   return (
-    <section className="mt-4 md:mt-16 text-foreground m-0 p-0 pb-16">
-      {/* Certifications Section */}
-      <div className="mt-12 md:mt-16">
-        <div className="text-center mb-8 lg:mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold">Certifications</h2>
-        </div>
-        
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 px-4">
-          {certifications.map((cert, certIndex) => (
-            <motion.a
-              key={certIndex}
-              href={cert.credlyUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex flex-col items-center justify-center p-6 bg-gray-100/10 rounded-xl hover:bg-gray-100/20 hover:scale-105 transition-all duration-300 border-2 border-gray-300/30 hover:border-gray-200/50 shadow-xl hover:shadow-2xl hover:shadow-white/10 backdrop-blur-md cursor-pointer no-underline"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: certIndex * 0.1 }}
-            >
-              <div className="mb-4 flex items-center justify-center min-h-[120px] w-full bg-white/20 rounded-lg p-4 backdrop-blur-sm border border-white/20 hover:bg-white/30 hover:border-white/40 transition-all duration-300">
+    <section className="py-10 md:py-16 px-4 md:px-0 max-w-6xl mx-auto">
+      <div className="text-center mb-10">
+        <p className="text-sm uppercase tracking-[0.3em] text-emerald-400">Certifications</p>
+        <h2 className="mt-3 text-3xl sm:text-4xl font-semibold text-white">Proof of the platforms and cloud skills I rely on</h2>
+        <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-gray-300 leading-7">
+          Recognized certifications that reflect the expertise I bring to architecture, cloud integration, and AI-enabled production systems.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
+        {certifications.map((cert, certIndex) => (
+          <motion.a
+            key={certIndex}
+            href={cert.credlyUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950/80 p-6 shadow-[0_30px_90px_rgba(0,0,0,0.25)] transition-transform duration-300 hover:-translate-y-1 hover:border-emerald-400/40"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.3, delay: certIndex * 0.1 }}
+          >
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-400/60 via-transparent to-emerald-400/10" />
+            <div className="relative flex flex-col items-center gap-5 text-center">
+              <div className="flex h-28 w-28 items-center justify-center rounded-full border border-white/10 bg-white/5 p-4 transition duration-300 group-hover:bg-emerald-400/10">
                 <img
                   src={cert.badgeUrl}
                   alt={cert.name}
-                  width={120}
-                  height={120}
-                  className="object-contain w-auto h-auto filter brightness-110 contrast-110 drop-shadow-lg"
-                  style={{ maxWidth: '120px', maxHeight: '120px' }}
-                  onError={(e) => {
-                    // Fallback to issuer logo if badge fails to load
-                    const target = e.target as HTMLImageElement;
+                  width={100}
+                  height={100}
+                  className="object-contain w-full h-full"
+                  onError={(event) => {
+                    const target = event.currentTarget;
                     target.src = cert.logo;
-                    target.style.maxWidth = '100px';
-                    target.style.maxHeight = '100px';
                   }}
                 />
               </div>
-              <h3 className="text-lg sm:text-xl font-bold text-gray-100 mt-2 text-center mb-2">
-                {cert.name}
-              </h3>
-              <p className="text-sm text-gray-300 text-center">
-                {cert.issuer}
-              </p>
-            </motion.a>
-          ))}
-        </div>
+
+              <div className="space-y-3 px-2">
+                <h3 className="text-lg sm:text-xl font-semibold text-white">{cert.name}</h3>
+                <p className="text-sm text-gray-400">{cert.issuer}</p>
+              </div>
+            </div>
+          </motion.a>
+        ))}
       </div>
     </section>
   );
