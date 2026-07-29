@@ -1,6 +1,5 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 
 const NAV_LINKS = [
   { href: '#experience', label: 'Experience' },
@@ -8,14 +7,6 @@ const NAV_LINKS = [
   { href: '#skills', label: 'Skills' },
   { href: '#contact', label: 'Contact' },
 ];
-
-function formatLocalTime(date: Date) {
-  return date.toLocaleTimeString('en-US', {
-    hour: 'numeric',
-    minute: '2-digit',
-    timeZone: 'America/New_York',
-  });
-}
 
 export default function StatusBar() {
 return (
