@@ -1,20 +1,6 @@
-import Contact from "./components/blocks/Contact";
-import Header from "./components/common/Header";
 import "./globals.css";
-import { Inter, JetBrains_Mono } from "next/font/google";
-
-// Load fonts with CSS variables
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-});
+import { Analytics } from "@vercel/analytics/next";
+import LegacyChrome from "./components/common/LegacyChrome";
 
 export const metadata = {
   title: "Vamsi Morisetti",
@@ -33,15 +19,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${jetbrains.variable}`}>
+    <html lang="en">
       <body>
-        <main className="min-h-screen flex flex-col">
-          <Header />
-          <div className="flex-grow container mx-auto max-w-6xl px-4">
-            {children}
-          </div>
-          <Contact />
-        </main>
+        <LegacyChrome>{children}</LegacyChrome>
+        <Analytics />
       </body>
     </html>
   );
