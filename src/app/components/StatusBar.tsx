@@ -18,15 +18,7 @@ function formatLocalTime(date: Date) {
 }
 
 export default function StatusBar() {
-  const [time, setTime] = useState<string | null>(null);
-
-  useEffect(() => {
-    setTime(formatLocalTime(new Date()));
-    const interval = setInterval(() => setTime(formatLocalTime(new Date())), 30_000);
-    return () => clearInterval(interval);
-  }, []);
-
-  return (
+return (
     <div className="sticky top-0 z-50 border-b border-borderc bg-ink/70 backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         <div className="flex items-center gap-2 text-sm text-textmuted sm:text-base">
