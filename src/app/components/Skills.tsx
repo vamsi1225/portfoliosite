@@ -1,6 +1,6 @@
 'use client';
 
-import { BadgeCheck, Globe, Workflow, type LucideIcon } from 'lucide-react';
+import { BadgeCheck, ExternalLink, Globe, Workflow, type LucideIcon } from 'lucide-react';
 import type { IconType } from 'react-icons';
 import {
   SiTypescript,
@@ -71,7 +71,11 @@ const SKILL_ICONS: Record<string, IconType | LucideIcon> = {
 };
 
 const CERTIFICATIONS = [
-  { name: 'AWS Certified Solutions Architect – Associate', issuer: 'Amazon Web Services' },
+  {
+    name: 'AWS Certified Solutions Architect – Associate',
+    issuer: 'Amazon Web Services',
+    credentialUrl: 'https://www.credly.com/badges/9e92fdcd-43a2-43ef-af70-5dc871830471/public_url',
+  },
   { name: 'Oracle Cloud Infrastructure AI Foundations Associate', issuer: 'Oracle' },
 ];
 
@@ -116,7 +120,25 @@ export default function Skills() {
           >
             <BadgeCheck className="mt-0.5 h-5 w-5 flex-none text-teal" aria-hidden="true" />
             <div>
-              <p className="text-sm font-medium text-white">{cert.name}</p>
+              {cert.credentialUrl ? (
+                <a
+                  href={cert.credentialUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1.5 text-sm font-medium text-white hover:text-teal hover:underline"
+                >
+                  {cert.name}
+                  <ExternalLink
+                    className="h-3.5 w-3.5 flex-none text-textmuted group-hover:text-teal"
+                    aria-hidden="true"
+                  />
+                </a>
+              ) : (
+                <p className="text-sm font-medium text-white">{cert.name}</p>
+              )}
+              {cert.credentialUrl && (
+                <p className="mt-0.5 text-[11px] text-textmuted">Click to view credential</p>
+              )}
               <p className="mt-1 text-xs text-textmuted">{cert.issuer}</p>
             </div>
           </div>

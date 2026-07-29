@@ -6,10 +6,10 @@ import { useReveal } from './useReveal';
 const ROLES = ['Full-stack developer', 'AI agent engineer', 'GenAI Engineer'];
 
 const METRICS = [
-  '500+ users served per semester',
-  '60% faster response times',
-  '99.8% workflow completion rate',
-  '99.5% production uptime',
+  'AI agent serving 500+ students each semester',
+  'Cut support response times 60% with automation',
+  'APIs powering 10,000+ monthly active users',
+  '	99.5% uptime, zero critical incidents',
 ];
 
 export default function Hero() {

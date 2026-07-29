@@ -41,7 +41,7 @@ const PROJECTS: Project[] = [
   description:
     'Event-driven scheduling platform integrated with Electronic Medical Records — serverless workflows on AWS Lambda and Step Functions with built-in retries and failure recovery, backed by full CloudWatch observability in production.',
   tags: ['99.8% completion rate', '45% less latency', '80% faster search'],
-  stack: 'GraphQL · Apollo Client · AWS Lambda · Step Functions · CloudWatch',
+  stack: 'GraphQL · Apollo Client · React · Node.js · AWS Lambda · Step Functions · AWS RDS · CloudWatch',
 },
 {
   name: 'HiveFeed',

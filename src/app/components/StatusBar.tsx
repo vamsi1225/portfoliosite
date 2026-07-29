@@ -36,9 +36,14 @@ export default function StatusBar() {
           </span>
           <span className="font-medium text-white">Open to opportunities</span>
           <span className="hidden text-textfaint sm:inline">&middot;</span>
+          <span className="relative flex h-2.5 w-2.5 flex-none">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75 motion-reduce:animate-none" />
+            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-teal" />
+          </span>
+          <span className="font-medium text-white">Open to relocation</span>
+          <span className="hidden text-textfaint sm:inline">&middot;</span>
           <span className="hidden text-white/80 sm:inline">Cleveland, OH</span>
           <span className="hidden text-textfaint md:inline">&middot;</span>
-          <span className="hidden tabular-nums text-white/80 md:inline">{time ?? '--:--'}</span>
         </div>
 
         <nav className="hidden items-center gap-6 text-sm text-textmuted sm:flex">
