@@ -1,17 +1,19 @@
-import HeroIntro from "./components/blocks/HeroIntro";
-import WorkExperience from "./components/blocks/WorkExperience";
-import Projects from "./components/blocks/Projects";
-import Skills from "./components/blocks/Skills";
-import Certifications from "./components/blocks/Certifications";
+import StatusBar from "./components/StatusBar";
+import Hero from "./components/Hero";
+import Experience from "./components/Experience";
+import Work from "./components/Work";
+import Skills from "./components/Skills";
+import Contact from "./components/Contact";
 
 export default function Home() {
   return (
-    <div>
-      <HeroIntro />
-      <WorkExperience />
-      <Projects />
-      <Certifications />
+    <div className="min-h-screen bg-ink text-white">
+      <StatusBar />
+      <Hero />
+      <Experience />
+      <Work />
       <Skills />
+      <Contact />
     </div>
   );
 }
